@@ -1,0 +1,1 @@
+Drop any PDFs here. Nested folders and arbitrary filenames are supported.
